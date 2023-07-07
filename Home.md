@@ -1,0 +1,19 @@
+# MaidIllagerForge wiki
+![2023-07-07_20 10 02](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/assets/17330907/5b9933b9-4773-4d75-938f-b7d5806d0257)
+このページはMinecraft Forge用のMod "MaidIllagerForge" のwikiです。
+
+# MaidIllager とは
+邪悪な村人の見た目が若干変わるModです。  
+これはForge版です。  
+
+[LittleMaidModelLoader-Architectury](https://github.com/SistrScarlet/LittleMaidModelLoader-Architectury)のテクスチャ画像を改変の上使用しています。    
+あみたろの声素材工房様( https://amitaro.net/ )の音声を使用しています。
+
+# ダウンロード
+リンク先にある`.jar`ファイルをダウンロードして、`mods`フォルダに入れてください。
+|リンク|対応バージョン|
+|---|---|
+|[0.2-forge-1.20.1](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.2-forge-1.20.1)|1.20.1|
+|[0.2-forge-1.19.3](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.2-forge-1.19.3)|1.19.3|
+
+[以前のバージョンはこちら](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases)
