@@ -4,7 +4,7 @@
 
 # MaidIllager とは
 邪悪な村人の見た目が若干変わるModです。  
-これはForge版です。  
+これはForge版です。[Fabric版はこちら](https://github.com/Yokohama-Miyazawa/MaidIllagerFabric/wiki)
 
 [LittleMaidModelLoader-Architectury](https://github.com/SistrScarlet/LittleMaidModelLoader-Architectury)のテクスチャ画像を改変の上使用しています。    
 あみたろの声素材工房様( https://amitaro.net/ )の音声を使用しています。
