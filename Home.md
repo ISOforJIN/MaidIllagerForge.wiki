@@ -9,6 +9,11 @@
 [LittleMaidModelLoader-Architectury](https://github.com/SistrScarlet/LittleMaidModelLoader-Architectury)のテクスチャ画像を改変の上使用しています。    
 あみたろの声素材工房様( https://amitaro.net/ )の音声を使用しています。
 
+# 対応バージョン
+- Minecraft Forge 1.20.1
+- Minecraft Forge 1.19.3
+- Minecraft Forge 1.19.2
+
 # 注意
 - このMODは開発中です。導入は自己責任でお願いします。
 - 営利目的での利用は禁止です。
