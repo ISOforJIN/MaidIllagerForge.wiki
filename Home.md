@@ -10,6 +10,7 @@
 あみたろの声素材工房様( https://amitaro.net/ )の音声を使用しています。
 
 # 対応バージョン
+- Minecraft Forge 1.20.2
 - Minecraft Forge 1.20.1
 - Minecraft Forge 1.19.3
 - Minecraft Forge 1.19.2
@@ -22,6 +23,7 @@
 リンク先にある`.jar`ファイルをダウンロードして、`mods`フォルダに入れてください。
 |リンク|対応バージョン|
 |---|---|
+|[0.1-forge-1.20.2](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.1-forge-1.20.2)|1.20.2|
 |[0.3.1-forge-1.20.1](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.3.1-forge-1.20.1)|1.20.1|
 |[0.3.1-forge-1.19.3](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.3.1-forge-1.19.3)|1.19.3|
 |[0.2-forge-1.19.2](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.2-forge-1.19.2)|1.19.2|
