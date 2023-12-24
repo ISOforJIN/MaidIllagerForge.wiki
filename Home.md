@@ -29,7 +29,7 @@
 |[0.2-forge-1.20.3](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.2-forge-1.20.3)|1.20.3|
 |[0.3-forge-1.20.2](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.3-forge-1.20.2)|1.20.2|
 |[0.5-forge-1.20.1](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.5-forge-1.20.1)|1.20.1|
-|[0.4-forge-1.19.3](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.4-forge-1.19.3)|1.19.3|
+|[0.5-forge-1.19.3](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.5-forge-1.19.3)|1.19.3|
 |[0.3-forge-1.19.2](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases/tag/v0.3-forge-1.19.2)|1.19.2|
 
 [以前のバージョンはこちら](https://github.com/Yokohama-Miyazawa/MaidIllagerForge/releases)
